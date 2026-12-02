@@ -13,6 +13,15 @@ export async function POST() {
     return NextResponse.json({ error: "STRIPE_PRICE_ID is not set" }, { status: 500 });
   }
 
+  // 新規受付終了：過去に契約した人（subscriptions に行がある人）だけ決済に進める
+  const existingUser = await prisma.user.findUnique({
+    where: { clerkId: userId },
+    select: { subscription: { select: { id: true } } },
+  });
+  if (!existingUser?.subscription) {
+    return NextResponse.json({ error: "新規のお申し込みの受付は終了しました" }, { status: 403 });
+  }
+
   // User upsert（外部キーエラー防止）
   const user = await prisma.user.upsert({
     where: { clerkId: userId },

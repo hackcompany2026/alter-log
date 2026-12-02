@@ -1,22 +1,12 @@
 import type { Metadata } from "next";
 import { auth } from "@clerk/nextjs/server";
 import { redirect } from "next/navigation";
-import LPClient from "./LPClient";
+import { ClosedNotice } from "./_components/ClosedNotice";
 
 export const metadata: Metadata = {
-  title: "Alter Log | 究極の客観視で、自分を知る。",
-  description: "AIがあなたの思考を観察し、毎晩密かに観察日記を書く。自分では気づけない認知の歪みやパターンを可視化する、新しいジャーナリング体験。",
-  openGraph: {
-    title: "Alter Log | 究極の客観視で、自分を知る。",
-    description: "AIがあなたの思考を観察し、毎晩密かに観察日記を書く。自分では気づけない認知の歪みやパターンを可視化する、新しいジャーナリング体験。",
-    siteName: "Alter Log",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Alter Log | 究極の客観視で、自分を知る。",
-    description: "AIがあなたの思考を観察し、毎晩密かに観察日記を書く。自分では気づけない認知の歪みやパターンを可視化する、新しいジャーナリング体験。",
-  },
+  title: "Alter Log",
+  description: "Alter Log は新規のお申し込みの受付を終了しました。ご利用中の方はログインしてご利用いただけます。",
+  robots: { index: false },
 };
 
 // AlterIcon は他の多くのページで import されているため export を維持
@@ -40,5 +30,5 @@ export default async function Home() {
   const { userId } = await auth();
   if (userId) redirect("/chat?mode=journal");
 
-  return <LPClient />;
+  return <ClosedNotice />;
 }

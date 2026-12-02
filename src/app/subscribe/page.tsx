@@ -2,10 +2,19 @@ import { auth } from "@clerk/nextjs/server";
 import { redirect } from "next/navigation";
 import { CheckoutButton } from "@/app/_components/CheckoutButton";
 import { SignOutLink } from "@/app/_components/SignOutLink";
+import { ClosedNotice } from "@/app/_components/ClosedNotice";
+import { prisma } from "@/lib/prisma";
 
 export default async function SubscribePage() {
   const { userId } = await auth();
   if (!userId) redirect("/sign-in");
+
+  // 新規受付終了：一度も契約していない人には案内だけを出す。過去に契約した人は再開できる。
+  const user = await prisma.user.findUnique({
+    where: { clerkId: userId },
+    select: { subscription: { select: { id: true } } },
+  });
+  if (!user?.subscription) return <ClosedNotice signedIn />;
 
   return (
     <main className="min-h-screen bg-[#0B0E13] flex flex-col items-center justify-center px-6">

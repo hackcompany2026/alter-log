@@ -1,9 +1,6 @@
-import { SignUp } from "@clerk/nextjs";
+import { redirect } from "next/navigation";
 
+// 新規受付終了のため、登録画面は案内ページへ送る
 export default function SignUpPage() {
-  return (
-    <div className="min-h-screen bg-zinc-950 flex items-center justify-center">
-      <SignUp forceRedirectUrl="/chat?mode=journal" />
-    </div>
-  );
+  redirect("/");
 }
