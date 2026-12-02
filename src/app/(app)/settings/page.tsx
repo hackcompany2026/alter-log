@@ -103,7 +103,7 @@ export default async function SettingsPage() {
 
           {/* お問い合わせ */}
           <a
-            href="mailto:support@alter-log.com"
+            href="mailto:univ.of.hack@gmail.com"
             className="px-4 py-4 flex items-center justify-between hover:bg-white/[0.03] transition-colors"
           >
             <span className="text-sm text-white/75">お問い合わせ</span>
@@ -117,8 +117,8 @@ export default async function SettingsPage() {
         {/* アカウント削除案内 */}
         <p className="mt-6 text-center text-[11px] text-white/25 leading-relaxed">
           アカウントを削除したい場合は{" "}
-          <a href="mailto:support@alter-log.com" className="underline underline-offset-2 hover:text-white/40 transition-colors">
-            support@alter-log.com
+          <a href="mailto:univ.of.hack@gmail.com" className="underline underline-offset-2 hover:text-white/40 transition-colors">
+            univ.of.hack@gmail.com
           </a>{" "}
           までご連絡ください。
         </p>

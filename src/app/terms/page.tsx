@@ -47,7 +47,7 @@ export default function TermsPage() {
 
           <section>
             <h2 className="text-base font-bold text-[#E8E3D8] mb-3">第4条（解約・返金・データ保持）</h2>
-            <p>ユーザーはいつでも解約することができます。解約後は、その月の末日まで引き続きサービスをご利用いただけます。お申し込みから7日以内にご満足いただけない場合は、理由を問わず全額返金いたします。返金をご希望の場合は support@alter-log.com までご連絡ください。</p>
+            <p>ユーザーはいつでも解約することができます。解約後は、その月の末日まで引き続きサービスをご利用いただけます。お申し込みから7日以内にご満足いただけない場合は、理由を問わず全額返金いたします。返金をご希望の場合は univ.of.hack@gmail.com までご連絡ください。</p>
             <p className="mt-3">サブスクリプション解約後もアカウントおよびお客様のデータは保持され、過去の記録を閲覧いただけます。</p>
           </section>
 
@@ -98,7 +98,7 @@ export default function TermsPage() {
 
           <section>
             <h2 className="text-base font-bold text-[#E8E3D8] mb-3">第11条（アカウントの削除）</h2>
-            <p>アカウントの削除をご希望の場合は、support@alter-log.com までご連絡ください。アカウント削除後30日以内に全てのデータを完全に削除いたします。</p>
+            <p>アカウントの削除をご希望の場合は、univ.of.hack@gmail.com までご連絡ください。アカウント削除後30日以内に全てのデータを完全に削除いたします。</p>
           </section>
 
         </div>

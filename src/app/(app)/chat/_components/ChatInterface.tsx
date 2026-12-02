@@ -896,7 +896,7 @@ export function ChatInterface({
               style={{ background: "rgba(138,130,118,0.08)", border: "1px solid rgba(138,130,118,0.18)" }}
             >
               <p className="flex-1 text-[11px] text-[#8A8276]/80 leading-snug">
-                7日以内の返金をご希望の場合は support@alter-log.com までご連絡ください。
+                7日以内の返金をご希望の場合は univ.of.hack@gmail.com までご連絡ください。
               </p>
               <button
                 type="button"

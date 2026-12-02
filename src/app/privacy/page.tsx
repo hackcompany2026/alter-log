@@ -82,7 +82,7 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="text-base font-bold text-[#E8E3D8] mb-3">データの保管と削除</h2>
-            <p>ユーザーの入力データはサービス提供のために保管されます。アカウントを削除する場合は、カスタマーサポートまでご連絡ください。関連するデータを適切に削除いたします。</p>
+            <p>ユーザーの入力データはサービス提供のために保管されます。アカウントを削除する場合は、univ.of.hack@gmail.com までご連絡ください。関連するデータを適切に削除いたします。</p>
           </section>
 
           <section>
@@ -97,7 +97,7 @@ export default function PrivacyPage() {
 
           <section>
             <h2 className="text-base font-bold text-[#E8E3D8] mb-3">お問い合わせ</h2>
-            <p>本プライバシーポリシーに関するご質問・ご意見は、サービス内のお問い合わせフォームよりご連絡ください。</p>
+            <p>本プライバシーポリシーに関するご質問・ご意見は、univ.of.hack@gmail.com までメールでご連絡ください。</p>
           </section>
 
         </div>
